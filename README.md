@@ -20,8 +20,8 @@ Website: [abobkrtagalden.com](https://abobkrtagalden.com) · [LinkedIn](https://
 | **RAG Document Search** | Upload documents and ask questions answered only from them, with sources. | Runs on a Python server | [rag-document-search](https://github.com/ABOBKR-TAGALDEN/rag-document-search) |
 | **Retail POS & Inventory** | Multi-branch sales, stock, purchases and reports in PHP and MySQL. | [system.abobkrtagalden.com](https://system.abobkrtagalden.com) | [system](https://github.com/ABOBKR-TAGALDEN/system) |
 | **Royal Palm Hotel** | Hotel website with booking and an admin panel, no framework. | [Open](https://abobkrtagalden.com/projects/royal-palm-hotel/) | [royal-palm-hotel](https://github.com/ABOBKR-TAGALDEN/royal-palm-hotel) |
-| **English Quest** | Android game for learning English vocabulary. | [APK](https://github.com/ABOBKR-TAGALDEN/english-quest/releases) | [english-quest](https://github.com/ABOBKR-TAGALDEN/english-quest) |
-| **LexiGo** | Android language-learning app with lessons, levels and achievements. | [APK](https://github.com/ABOBKR-TAGALDEN/lexigo/releases) | [lexigo](https://github.com/ABOBKR-TAGALDEN/lexigo) |
+| **English Quest** | Android game for learning English vocabulary. | [APK](https://github.com/ABOBKR-TAGALDEN/english-quest/raw/main/apk/english-quest-debug.apk) | [english-quest](https://github.com/ABOBKR-TAGALDEN/english-quest) |
+| **LexiGo** | Android language-learning app with lessons, levels and achievements. | [APK](https://github.com/ABOBKR-TAGALDEN/lexigo/raw/main/apk/lexigo-debug.apk) | [lexigo](https://github.com/ABOBKR-TAGALDEN/lexigo) |
 | **XORA** | Multilingual website of my software company. | [xora.business](https://xora.business) | [Xora](https://github.com/ABOBKR-TAGALDEN/Xora) |
 | **Exam results portal** | Unofficial concept for a national exam results portal. | [Open](https://portfolios.abobkrtagalden.com) | [sudan-results-portal](https://github.com/ABOBKR-TAGALDEN/sudan-results-portal) |
 | **This portfolio** | My personal site in Arabic and English. | [abobkrtagalden.com](https://abobkrtagalden.com) | [abobkrtagalden.com](https://github.com/ABOBKR-TAGALDEN/abobkrtagalden.com) |
